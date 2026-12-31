@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guriya Ray | Web Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Guriya Ray</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="hero">
+    <div>
+        <p>Hello, I'm</p>
+
+        <h1>Guriya Ray</h1>
+
+        <h2>I'm a <span id="typing"></span></h2>
+
+        <p>
+            I create responsive and user-friendly websites
+            using modern web technologies.
+        </p>
+
+        <a href="#projects" class="btn">View My Projects</a>
+        <a href="assets/resume.pdf" class="btn">Download Resume</a>
+
+        <div class="profile-container">
+            <img src="assets/profile.jpg"
+                 alt="Guriya Ray Profile Photo">
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/guriyaray131-bot"
+               target="_blank">GitHub</a>
+
+            <a href="https://www.linkedin.com/in/guriya-ray-2a046741a"
+               target="_blank">LinkedIn</a>
+
+            <a href="mailto:guriyaray131@gmail.com">Email Me</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am Guriya Ray, a final-year B.Tech Computer
+        Science student and aspiring Full Stack Developer.
+
+        I enjoy creating responsive websites and
+        web applications using HTML, CSS, JavaScript,
+        Node.js and MongoDB.
+
+        I am passionate about learning new technologies
+        and solving real-world problems.
+    </p>
+
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+        <div>React</div>
+        <div>Node.js</div>
+        <div>MongoDB</div>
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+
+        <h3>CHEETAA – Electric Mobility Platform</h3>
+
+        <p>
+            An electric mobility platform designed for
+            delivery partners, showcasing electric scooters
+            and mobility solutions.
+        </p>
+
+        <p>
+            Technologies: HTML, CSS, JavaScript
+        </p>
+
+        <a href="https://cheetaaev.com/"
+           target="_blank">Live Website</a>
+
+        <a href="https://www.linkedin.com/in/guriya-ray-2a046741a"
+           target="_blank">Project Post</a>
+
+    </div>
+
+    <div class="project-card">
+
+        <h3>Personal Portfolio Website</h3>
+
+        <p>
+            A responsive personal portfolio website
+            showcasing my profile, skills, projects
+            and contact information.
+        </p>
+
+        <p>
+            Technologies: HTML, CSS, JavaScript
+        </p>
+
+        <a href="#home">Live Demo</a>
+
+        <a href="https://github.com/guriyaray131-bot"
+           target="_blank">GitHub</a>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            id="message"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+    <p id="response"></p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© 2026 Guriya Ray. All Rights Reserved.</p>
+
+</footer>
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
